@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quiz Application - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">QuizMaster</div>
+      <nav>
+        <button id="hamburger" class="hamburger">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="quiz.html">Create Quiz</a>
+          <a href="questions.html">Questions</a>
+          <a href="categories.html">Categories</a>
+          <a href="about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="header-hero">
+      <div class="hero-card">
+        <h1 class="h1">Test Your Knowledge.<br>Challenge Yourself.</h1>
+        <p class="h2">Create dynamic quizzes from our question database and get instant results.</p>
+        <div style="display:flex;gap:12px">
+          <button id="start-quiz" class="btn">Start Quiz</button>
+          <button id="browse-questions" class="btn secondary">Browse Questions</button>
+        </div>
+      </div>
+      <div style="width:320px" class="card">
+        <h3 style="margin-top:0">Quick Stats</h3>
+        <div style="color:var(--muted)">Microservices-powered quizzes</div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <h3>Dynamic Quizzes</h3>
+        <div class="muted">Generate quizzes dynamically from stored questions.</div>
+      </div>
+      <div class="feature">
+        <h3>Instant Results</h3>
+        <div class="muted">Submit your answers and instantly see your score.</div>
+      </div>
+      <div class="feature">
+        <h3>Microservices</h3>
+        <div class="muted">Built using Spring Boot Microservices architecture.</div>
+      </div>
+      <div class="feature">
+        <h3>Service Discovery</h3>
+        <div class="muted">Powered by Eureka Service Discovery.</div>
+      </div>
+    </section>
+
+    <section class="architecture">
+      <h3>Architecture</h3>
+      <div class="card" style="margin-top:12px;padding:20px;display:flex;justify-content:center">
+        <div style="text-align:center;font-family:monospace;color:var(--muted)">
+          <div style="background:var(--surface);padding:12px;border-radius:8px;display:inline-block;box-shadow:0 8px 20px rgba(2,6,23,0.06)">HTML/CSS/JS<br>Frontend</div>
+          <div style="height:24px"></div>
+          <div style="background:var(--surface);padding:12px;border-radius:8px;display:inline-block;box-shadow:0 8px 20px rgba(2,6,23,0.06);">API Gateway</div>
+          <div style="height:18px"></div>
+          <div style="display:flex;gap:24px;justify-content:center;margin-top:8px">
+            <div style="background:var(--surface);padding:12px;border-radius:8px;min-width:140px;box-shadow:0 8px 20px rgba(2,6,23,0.06)">Question Service</div>
+            <div style="background:var(--surface);padding:12px;border-radius:8px;min-width:140px;box-shadow:0 8px 20px rgba(2,6,23,0.06)">Quiz Service</div>
+          </div>
+          <div style="height:18px"></div>
+          <div style="background:var(--surface);padding:12px;border-radius:8px;display:inline-block;box-shadow:0 8px 20px rgba(2,6,23,0.06)">MySQL</div>
+
+          <div style="margin-top:10px;color:var(--muted);font-size:13px">Eureka Service Registry</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <strong>Quiz Application</strong><br>
+          Built with Spring Boot Microservices and Vanilla JavaScript
+        </div>
+        <div>© 2026 Quiz Application</div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/home.js"></script>
+  <script type="module" src="js/navbar.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Categories</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">QuizMaster</div>
+      <nav>
+        <button id="hamburger" class="hamburger">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="quiz.html">Create Quiz</a>
+          <a href="questions.html">Questions</a>
+          <a href="categories.html">Categories</a>
+          <a href="about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h3>Explore Categories</h3>
+    <div id="categories" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:12px"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <strong>Quiz Application</strong><br>
+          Built with Spring Boot Microservices and Vanilla JavaScript
+        </div>
+        <div>© 2026 Quiz Application</div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/categories.js"></script>
+  <script type="module" src="js/navbar.js"></script>
+</body>
+</html>

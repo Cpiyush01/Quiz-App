@@ -25,15 +25,16 @@ public class QuizService {
     QuizInterface quizInterface;
 
 
-    public ResponseEntity<String> createQuiz(String category, int numQ, String title) {
+    public ResponseEntity<Integer> createQuiz(String category, int numQ, String title) {
 
         List<Integer> questions = quizInterface.getQuestionsForQuiz(category, numQ).getBody();
         Quiz quiz = new Quiz();
         quiz.setTitle(title);
         quiz.setQuestionIds(questions);
-        quizDao.save(quiz);
+        Quiz saved = quizDao.save(quiz);
 
-        return new ResponseEntity<>("Success", HttpStatus.CREATED);
+        // Return the created quiz id so frontend can load the quiz by id
+        return new ResponseEntity<>(saved.getId(), HttpStatus.CREATED);
 
     }
 

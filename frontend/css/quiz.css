@@ -1,0 +1,3 @@
+/* quiz specific styles already mostly in style.css but keep overrides here */
+.timer{font-weight:600;color:var(--muted)}
+.question-title{font-size:18px;font-weight:600;margin-bottom:8px}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Questions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">QuizMaster</div>
+      <nav>
+        <button id="hamburger" class="hamburger">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="quiz.html">Create Quiz</a>
+          <a href="questions.html">Questions</a>
+          <a href="categories.html">Categories</a>
+          <a href="about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h3>Question Management</h3>
+      <div style="display:flex;gap:12px;margin-bottom:12px">
+        <input id="search" placeholder="Search questions..." class="input">
+      </div>
+      <table class="table">
+        <thead><tr><th>Question</th><th>Category</th><th>Action</th></tr></thead>
+        <tbody id="questions-list"></tbody>
+      </table>
+    </section>
+
+    <section class="card" style="margin-top:12px">
+      <h3>Add Question</h3>
+      <form id="add-question-form">
+        <div class="form-row"><label>Question</label><input name="questionTitle" required class="input"></div>
+        <div class="form-row"><label>Option 1</label><input name="option1" required class="input"></div>
+        <div class="form-row"><label>Option 2</label><input name="option2" required class="input"></div>
+        <div class="form-row"><label>Option 3</label><input name="option3" required class="input"></div>
+        <div class="form-row"><label>Option 4</label><input name="option4" required class="input"></div>
+        <div class="form-row"><label>Correct Answer</label><input name="rightAnswer" required class="input"></div>
+        <div class="form-row"><label>Category</label><input name="category" class="input"></div>
+        <div class="form-row"><label>Difficulty Level</label><input name="difficultylevel" class="input"></div>
+        <div><button id="add-btn" class="btn" type="submit">Add Question</button></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <strong>Quiz Application</strong><br>
+          Built with Spring Boot Microservices and Vanilla JavaScript
+        </div>
+        <div>© 2026 Quiz Application</div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/questions.js"></script>
+  <script type="module" src="js/navbar.js"></script>
+</body>
+</html>

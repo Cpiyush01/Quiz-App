@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Create / Take Quiz</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">QuizMaster</div>
+      <nav>
+        <button id="hamburger" class="hamburger">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="quiz.html">Create Quiz</a>
+          <a href="questions.html">Questions</a>
+          <a href="categories.html">Categories</a>
+          <a href="about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="loading" style="display:none">Loading...</div>
+
+    <section id="create-panel" class="card">
+      <h3>Create Your Quiz</h3>
+      <form id="create-quiz-form">
+        <div class="form-row">
+          <label for="quiz-title">Title</label>
+          <input id="quiz-title" name="title" class="input" placeholder="Optional title">
+        </div>
+        <div class="form-row">
+          <label for="quiz-category">Category</label>
+          <select id="quiz-category"><option value="">Select category</option></select>
+        </div>
+        <div class="form-row">
+          <label for="num-questions">Number of Questions</label>
+          <input id="num-questions" type="number" min="1" max="50" value="10">
+        </div>
+        <div style="display:flex;gap:12px">
+          <button id="create-btn" class="btn" type="submit">Create Quiz</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="quiz-panel" style="display:none">
+      <div class="quiz-shell">
+        <div class="quiz-panel card">
+          <div class="question-title" id="q-title">Question text</div>
+          <div style="color:var(--muted);font-size:13px" id="q-count">Question 1 of 10</div>
+          <div class="progress" style="margin-top:12px;margin-bottom:12px"><i style="width:0%"></i></div>
+          <div id="options"></div>
+          <div class="controls">
+            <div><button id="prev-btn" class="btn secondary">Previous</button></div>
+            <div>
+              <button id="next-btn" class="btn secondary">Next</button>
+              <button id="submit-btn" class="btn" style="margin-left:8px">Submit Quiz</button>
+            </div>
+          </div>
+        </div>
+        <aside class="side-panel card">
+          <h4>Quiz</h4>
+          <div style="color:var(--muted)" id="meta">Meta information</div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <strong>Quiz Application</strong><br>
+          Built with Spring Boot Microservices and Vanilla JavaScript
+        </div>
+        <div>© 2026 Quiz Application</div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/quiz.js"></script>
+  <script type="module" src="js/navbar.js"></script>
+</body>
+</html>

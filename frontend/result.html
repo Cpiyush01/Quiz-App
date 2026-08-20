@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Result</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .score-circle{width:160px;height:160px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:conic-gradient(var(--primary) var(--pct), #E6EEF9 0);box-shadow:0 8px 30px rgba(2,6,23,0.06)}
+    .score-inner{background:var(--surface);width:120px;height:120px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column}
+    .score-value{font-size:28px;font-weight:700}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">QuizMaster</div>
+      <nav>
+        <button id="hamburger" class="hamburger">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="quiz.html">Create Quiz</a>
+          <a href="questions.html">Questions</a>
+          <a href="categories.html">Categories</a>
+          <a href="about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" style="text-align:center;padding:36px">
+      <h2>Quiz Completed!</h2>
+      <div style="margin:18px 0">
+        <div id="score-wrap" style="display:flex;justify-content:center"></div>
+      </div>
+      <div id="summary" style="margin-top:18px"></div>
+      <div style="margin-top:18px;display:flex;gap:12px;justify-content:center">
+        <button id="try-again" class="btn">Try Again</button>
+        <button id="home" class="btn secondary">Home</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <strong>Quiz Application</strong><br>
+          Built with Spring Boot Microservices and Vanilla JavaScript
+        </div>
+        <div>© 2026 Quiz Application</div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/navbar.js"></script>
+  <script type="module" src="js/result.js"></script>
+</body>
+</html>
